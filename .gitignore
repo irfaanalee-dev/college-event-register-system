@@ -1,0 +1,23 @@
+# Generated files
+build/
+target/
+bin/
+*.class
+*.war
+
+# Eclipse temporary files
+.metadata/
+*.launch
+
+# Credentials
+.env
+.env.*
+*.log
+
+# Database backups
+*.sql
+!database/schema.sql
+
+# Operating system files
+Thumbs.db
+.DS_Store
