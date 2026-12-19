@@ -3,7 +3,7 @@
     HttpSession adminSession = request.getSession(false);
     if(adminSession == null || adminSession.getAttribute("userRole") == null
        || !adminSession.getAttribute("userRole").equals("admin")) {
-        response.sendRedirect("../login.jsp");
+        response.sendRedirect("../index.jsp");
         return;
     }
 %>

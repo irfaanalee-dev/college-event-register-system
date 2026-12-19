@@ -17,7 +17,7 @@ public class RegisterEventServlet extends HttpServlet {
         HttpSession session = request.getSession(false);
         if(session == null || session.getAttribute("userRole") == null
            || !session.getAttribute("userRole").equals("student")) {
-            response.sendRedirect("login.jsp");
+            response.sendRedirect("index.jsp");
             return;
         }
 

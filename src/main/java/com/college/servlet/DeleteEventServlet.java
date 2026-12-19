@@ -17,7 +17,7 @@ public class DeleteEventServlet extends HttpServlet {
         HttpSession session = request.getSession(false);
         if(session == null || session.getAttribute("userRole") == null
            || !session.getAttribute("userRole").equals("admin")) {
-            response.sendRedirect("login.jsp");
+            response.sendRedirect("index.jsp");
             return;
         }
 

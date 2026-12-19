@@ -5,7 +5,7 @@
     HttpSession facultySession = request.getSession(false);
     if(facultySession == null || facultySession.getAttribute("userRole") == null
        || !facultySession.getAttribute("userRole").equals("faculty")) {
-        response.sendRedirect("../login.jsp");
+        response.sendRedirect("../index.jsp");
         return;
     }
     String facultyName = (String) facultySession.getAttribute("userName");

@@ -17,7 +17,7 @@ public class EditEventServlet extends HttpServlet {
         HttpSession session = request.getSession(false);
         if(session == null || session.getAttribute("userRole") == null
            || !session.getAttribute("userRole").equals("admin")) {
-            response.sendRedirect(request.getContextPath() + "/login.jsp");
+            response.sendRedirect(request.getContextPath() + "/index.jsp");
             return;
         }
 

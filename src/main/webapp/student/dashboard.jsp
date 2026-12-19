@@ -5,7 +5,7 @@
     HttpSession studentSession = request.getSession(false);
     if(studentSession == null || studentSession.getAttribute("userRole") == null 
        || !studentSession.getAttribute("userRole").equals("student")) {
-        response.sendRedirect("../login.jsp");
+        response.sendRedirect("../index.jsp");
         return;
     }
     String studentName = (String) studentSession.getAttribute("userName");
